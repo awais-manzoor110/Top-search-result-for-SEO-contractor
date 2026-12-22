@@ -1,31 +1,25 @@
-# Assignment
+# Top search results for "SEO for contractors"
 
-## Getting Started
+A small Cypress script that searches Google for "SEO for contractors" and prints the names of the first ten results.
 
-### Prerequisites
+## Setup
 
-- Node.js and npm installed
+You need Node.js, npm and Chrome.
 
-### Installation
+```sh
+git clone https://github.com/awais-manzoor110/Top-search-result-for-SEO-contractor.git
+cd Top-search-result-for-SEO-contractor
+npm ci
+```
 
-1. Clone the repository.
-   ```sh
-   git clone https://github.com/awais-manzoor110/assignment.git
-   ```
+## Run
 
-### Usage
+```sh
+npm run Top-Ten-Result
+```
 
-1. Navigate to the project directory.
+The script depends on class names in Google's results page. Google changes these and may show a consent page or CAPTCHA, so the selector can need updating.
 
-   ```sh
-   cd assignment
-   ```
+## Example result
 
-2. Run the script to get the top results.
-   ```sh
-   npm run Top-Results
-   ```
-
-### Test Results
-
-![](https://github.com/awais-manzoor110/assignment/blob/master/cypress/fixtures/Result.png)
+![Example output](cypress/fixtures/Result.png)
